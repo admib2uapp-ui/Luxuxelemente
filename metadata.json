@@ -1,0 +1,8 @@
+{
+  "name": "LuxusElemente Cash AI",
+  "description": "A comprehensive cash flow management system for a bespoke cabinet maker business, featuring an AI-driven chat interface for operational integrity.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
